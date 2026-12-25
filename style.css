@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #087f5b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #087f5b;
+    margin-bottom: 20px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #e6f4ef;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #087f5b;
+}
+
+#feedback {
+    margin-top: 20px;
+    padding: 12px;
+    background: #f0f0f0;
+    border-radius: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background: #087f5b;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #056344;
+}
+
+#expenseList {
+    list-style: none;
+}
+
+#expenseList li {
+    background: #f4f7f6;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 4px solid #087f5b;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background: #b02a37;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #087f5b;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    #expenseList li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
